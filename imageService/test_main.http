@@ -1,0 +1,32 @@
+
+GET http://127.0.0.1:8000/
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/hello/User
+Accept: application/json
+
+###
+# @timeout 120000
+POST http://192.168.11.117:8000/upload/post-image
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="test_ring.jpg"
+Content-Type: image/jpeg
+
+< ./engagement-ring-trend-recirc-getty-6-26-19da1d8b11a84f4c8f91a5f899b54ebf.jpg
+--boundary--
+
+###
+# @timeout 120000
+POST http://192.168.11.110:8000/upload/test
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="test_ring.jpg"
+Content-Type: image/jpeg
+
+< app/static/uploads/0a5e4fae-d58a-49c0-975d-69e3022e10f1_segmented.png
+--boundary--

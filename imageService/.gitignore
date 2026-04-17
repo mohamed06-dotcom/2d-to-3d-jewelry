@@ -1,0 +1,17 @@
+idea/
+.vscode/
+*.swp
+*.swo
+
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.venv/
+Pipfile.lock
+
+.idea
+0a63a2e4-2049-4a19-981b-636721ea1b32.jpg
+app/static/uploads/
+model/yolov8-seg/last.pt
